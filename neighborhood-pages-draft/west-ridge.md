@@ -2,15 +2,16 @@
 slug: west-ridge
 area: "West Ridge"
 url: "/neighborhoods/west-ridge"
-title: "West Ridge Window & Door Replacement | Bungalows & Devon Avenue"
+title: "Window & Door Replacement in West Ridge, Chicago | Bungalows & Shops"
 description: "West Ridge window replacement and door installation: historic bungalows, two-flats, Tudor co-ops and Devon Avenue storefronts. Free estimates. (312) 899-6643."
 h1: "West Ridge window replacement and door installation"
 subhead: "Bungalows, two-flats, the Tudor apartment buildings at Indian Boundary Park and the storefronts of Devon Avenue"
+zip_codes: "60645, 60659"
 primary_keyword: "window replacement West Ridge Chicago"
 secondary_keywords: "West Ridge windows and doors, bungalow window replacement, Devon Avenue storefront glass, co-op casement windows, two-flat windows, laminated security glass"
 ---
 
-West Ridge has two National Register bungalow districts, a ring of Tudor apartment buildings around a park, and one of the most crowded shopping streets in the city. That is a wide range for one neighborhood, and we work across all of it.
+West Ridge has two National Register bungalow districts, a cluster of Tudor apartment buildings beside a park, and one of the most crowded shopping streets in the city. That is a wide range for one neighborhood, and we work across all of it.
 
 ## The bungalow districts
 
@@ -18,11 +19,11 @@ The Talman West Ridge Bungalow Historic District runs from Devon to Pratt betwee
 
 West Ridge bungalows tend to be large, many with tile roofs, limestone trim and generous front windows. The front window is usually a wide three-part bay or a group of casements, often with art glass.
 
-We replace the working sash and frames and keep the decorative glass, either in place behind a storm panel or reset in a new unit. National Register listing honors these blocks without adding a city review, so the choice of product is yours. We will show you options that respect the house.
+We replace the working sash and frames and keep the decorative glass, either in place behind a storm panel or reset in a new unit. National Register listing does not add a city review, so the choice of product is yours. We will show you options that suit the house.
 
-## Tudor apartment buildings around Indian Boundary Park
+## Tudor apartment buildings at Indian Boundary Park
 
-Four apartment buildings from the 1920s face Indian Boundary Park: Park Gables, Park Castle, Park Manor and Park Crest. They were built as cooperatives in the Tudor Revival style, with slate roofs, half-timbered gables and tall casement windows.
+Four apartment buildings from the 1920s stand at the edge of Indian Boundary Park: Park Gables, Park Castle, Park Manor and Park Crest. They were built as cooperatives and form a Tudor Revival group. Park Gables shows the style best, with slate roofs, half-timbered gables and tall casement windows.
 
 In buildings like these the board sets the window standard. Replacements have to keep the casement proportions and the divided-lite pattern, and the work has to be scheduled around shared stairs and courtyards. We install to the board's specification and can help write one if none exists.
 
@@ -32,11 +33,11 @@ Between the bungalow blocks are brick two-flats, three-flats and courtyard build
 
 ## Devon Avenue
 
-Stretches of Devon Avenue carry honorary names for Gandhi, Jinnah, Sheikh Mujib and Golda Meir, which tells you who shops there. The sidewalks are full seven days a week, and the storefronts work hard. Sari shops and jewelers build elaborate window displays. Groceries prop their doors open. Restaurant glass runs with steam.
+Stretches of Devon Avenue carry honorary names for Gandhi, Jinnah, Sheikh Mujib and Golda Meir, which tells you who shops there. The sidewalks are full seven days a week. Sari shops and jewelers build elaborate window displays, groceries prop their doors open, and restaurant glass runs with steam.
 
-Jewelers and electronics stores want security glazing. Laminated glass holds together when struck, while ordinary tempered glass shatters completely. Grocers want wide doors that close themselves. Restaurants want insulated glass that stays clear. We replace framing, glass and doors for all of them, and we schedule around the weekend rush. More is under [storefront glass and door installation](/services).
+Jewelers and electronics stores ask for security glazing, because laminated glass holds together when struck while ordinary tempered glass shatters completely. Grocers want wide doors that close themselves, and restaurants want insulated glass that stays clear. We replace framing, glass and doors for all of them, and we schedule around the weekend rush. More is under [storefront glass and door installation](/services).
 
-West Ridge, in a list:
+Our West Ridge work includes:
 
 - Bay and casement window replacement for bungalows
 - New sash and frames around original art glass
@@ -44,12 +45,10 @@ West Ridge, in a list:
 - Double-hung windows for two-flats and courtyard buildings
 - Laminated security glass and storefront doors on Devon
 
-## What good service looks like
+## What to expect
 
-A window job should come with clear answers: who measures, who installs, how long it takes, what the warranty covers. Our post on [effective window replacement service in Chicago](/blog/blog/2014/10/07/effective-window-replacement-service-in-chicago/) sets out what to expect, and our page on [the company's approach](/about) explains how we run projects.
-
-## Estimates
+A window company should tell you who measures, who installs, how long the job takes and what the warranty covers. Our post on [effective window replacement service in Chicago](/blog/blog/2014/10/07/effective-window-replacement-service-in-chicago/) goes through it, and the [about page](/about) explains how we run projects.
 
 Our estimator comes to the property and measures each opening. The proposal that follows is free and specific. We are authorized to sell and install Pella, JELD-WEN, Marvin and Andersen, and our crews are our own employees.
 
-The western half of the neighborhood has its own page, [West Rogers Park](/neighborhoods/west-rogers-park). We also serve [Rogers Park](/neighborhoods/rogers-park) to the east and [Lincolnwood](/neighborhoods/lincolnwood) to the west. Speak with an estimator, (312) 899-6643, or [request a visit online](/contact).
+The western half of the neighborhood has its own page, [West Rogers Park](/neighborhoods/west-rogers-park). We also serve [Rogers Park](/neighborhoods/rogers-park) to the east and [Lincolnwood](/neighborhoods/lincolnwood) to the west. To speak with an estimator, call (312) 899-6643 or [request a visit online](/contact).

@@ -6,6 +6,7 @@ title: "Uptown & Andersonville Window and Door Replacement | Chicago"
 description: "Window and door replacement in Uptown and Andersonville: six-flats, Marine Drive high-rises, historic houses and Clark Street storefronts. (312) 899-6643."
 h1: "Uptown and Andersonville window and door replacement"
 subhead: "Six-flats, lakefront towers, Buena Park houses and the storefronts of Clark, Broadway and Argyle"
+zip_codes: "60640, 60613"
 primary_keyword: "window replacement Uptown Chicago"
 secondary_keywords: "Andersonville windows and doors, storefront glass Clark Street, historic storefront windows, condo window replacement Uptown, Marine Drive high-rise windows, art glass storm panels"
 ---
@@ -14,7 +15,7 @@ Uptown was Chicago's entertainment district in the 1920s, and it built like one.
 
 ## Windows in terra cotta and brick
 
-Terra cotta is hollow fired clay hung on a steel or masonry frame, and it does not forgive careless work. An anchor driven in the wrong place cracks it. Water that gets behind it rusts the steel. New windows in a terra cotta facade should be fastened to the structure behind the cladding, with the perimeter sealed so the wall still drains. That is how we install them.
+Terra cotta is hollow fired clay hung on a steel or masonry frame, and it does not forgive careless work. An anchor driven in the wrong place cracks it. Water that gets behind it rusts the steel. We fasten new windows in a terra cotta facade to the structure behind the cladding and seal the perimeter so the wall still drains.
 
 The Uptown Square District around Broadway and Lawrence is a Chicago Landmark district, so storefront and window changes there go through city review with the permit.
 
@@ -38,9 +39,9 @@ The towers along Marine Drive face open parkland and the lake beyond it, so noth
 
 Andersonville's storefronts have recessed entries, wood or metal bulkheads below the display glass, and transoms above. Keep those proportions and a new storefront looks like it has always been there.
 
-On Argyle, restaurant fronts work hard: steam inside, cold outside, and a door that never stops moving. Insulated glass in a thermally broken frame keeps the window clear enough to read the menu board through. We also replace entry doors and install fire-rated hollow metal doors for kitchens and rear exits. There is more under [historic and commercial storefront work](/services).
+On Argyle, a restaurant front has steam inside, cold outside, and a door that never stops moving. Insulated glass in a thermally broken frame keeps the window clear enough to read the menu board through. We also replace entry doors and install fire-rated hollow metal doors for kitchens and rear exits. There is more under [historic and commercial storefront work](/services).
 
-Common jobs in Uptown and Andersonville:
+Our work in Uptown and Andersonville includes:
 
 - Window replacement for six-flat and courtyard condo associations
 - Wood and clad sash for Buena Park and Hutchinson Street houses
@@ -50,6 +51,6 @@ Common jobs in Uptown and Andersonville:
 
 ## Estimates
 
-Chicago Windows & Doors has spent over 25 years on this work, using its own trained crews. An estimator will meet you at the property, measure, and put a price in writing. Our post on [the norms of a quality window replacement company](/blog/blog/2014/11/01/replacement-window-company/) is a fair checklist to hold us to.
+Chicago Windows & Doors has done this work for more than 25 years with its own trained crews. An estimator will meet you at the property, measure, and put a price in writing. Our post on [the norms of a quality window replacement company](/blog/blog/2014/11/01/replacement-window-company/) is a fair checklist to hold us to.
 
-Uptown's neighbors are on our route too: [Edgewater](/neighborhoods/edgewater) to the north, [Lakeview](/neighborhoods/lakeview) to the south, and [North Center and Ravenswood](/neighborhoods/north-center) to the west. To schedule a free estimate in Uptown or Andersonville, (312) 899-6643 reaches us on weekdays, and you can [contact us online](/contact) too.
+We also work in [Edgewater](/neighborhoods/edgewater) to the north, [Lakeview](/neighborhoods/lakeview) to the south, and [North Center and Ravenswood](/neighborhoods/north-center) to the west. To schedule a free estimate in Uptown or Andersonville, call (312) 899-6643 on a weekday or [contact us online](/contact).

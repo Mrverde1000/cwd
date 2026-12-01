@@ -6,6 +6,7 @@ title: "Pilsen & Bridgeport Window and Door Replacement | Chicago"
 description: "Pilsen and Bridgeport window replacement and doors: brick two-flats, workers' cottages, garden units, lofts and 18th Street storefronts. (312) 899-6643."
 h1: "Pilsen and Bridgeport window and door replacement"
 subhead: "Brick flats, workers' cottages, garden units and the storefronts of 18th Street and Halsted"
+zip_codes: "60608, 60616"
 primary_keyword: "window replacement Pilsen Chicago"
 secondary_keywords: "Bridgeport windows and doors, arched window replacement, two-flat windows Chicago, garden unit windows, loft windows Pilsen, storefront glass 18th Street"
 ---
@@ -22,7 +23,7 @@ For garden apartments we install awning and slider windows that close tight. For
 
 Bohemian, German, Irish and Lithuanian workers built Pilsen and Bridgeport in brick, with a segmental arch over nearly every window and a decorative cornice above. The arch is the trouble for off-the-shelf windows. A flat-topped unit leaves a half-moon gap, and over the years those gaps have been stuffed with wood, sheet metal or mortar.
 
-We order units with arched heads, or we set a flat unit beneath a properly built and flashed arch panel that matches the brick mould. Both ways, the opening ends up weathertight and looks deliberate. Our post on [prepping the rough opening](/blog/blog/2015/05/06/replacement-windows-in-chicago-prepping-the-rough-opening/) shows why the preparation counts.
+We order units with arched heads, or we set a flat unit beneath a properly built and flashed arch panel that matches the brick mould. Either way, the opening ends up weathertight and looks deliberate. We explain why the preparation counts in [prepping the rough opening](/blog/blog/2015/05/06/replacement-windows-in-chicago-prepping-the-rough-opening/).
 
 ## Frame cottages and two-flats in Bridgeport
 
@@ -32,15 +33,15 @@ Storm doors and new back doors are common additions, especially on the enclosed 
 
 ## Lofts, studios and galleries
 
-Both neighborhoods have large industrial buildings turned into studios and apartments. The Bridgeport Art Center and the Zhou B Art Center are both on 35th Street, and loft buildings stand near Cermak and Canalport in Pilsen. Their steel sash and wide masonry openings call for thermally broken aluminum windows with a matching grid.
+Both neighborhoods have large industrial buildings turned into studios and apartments, and loft buildings stand near Cermak and Canalport in Pilsen. Their steel sash and wide masonry openings call for thermally broken aluminum windows with a matching grid.
 
 ## Storefronts on 18th Street, Halsted and Morgan
 
-18th Street is Pilsen's main street, and its storefronts are small, old and hard-working. Restaurants and bakeries need doors that seal against the weather and glass that does not fog over from kitchen heat.
+18th Street is Pilsen's main street, and its storefronts are small and old. Restaurants and bakeries need doors that seal against the weather and glass that does not fog over from kitchen heat.
 
 On Halsted and Morgan in Bridgeport, newer cafes and shops have moved into buildings that sat empty for years, and a new storefront is often the first step. We install framing, insulated glass, entry doors and rear exit doors. Read more under [storefront and residential window replacement](/services).
 
-Pilsen and Bridgeport, summed up:
+Our work in Pilsen and Bridgeport includes:
 
 - Arched-top double-hung windows for brick flats and cottages
 - Garden-unit windows and below-grade entry doors
@@ -50,6 +51,6 @@ Pilsen and Bridgeport, summed up:
 
 ## Getting started
 
-Tell us what the building is and what bothers you about the windows. An estimator will come out, measure every opening, check the masonry or framing around it, and give you a written price. There is no charge for the visit. We are licensed, bonded and insured, and our first Chicago window jobs were more than 25 years ago.
+Tell us what the building is and what bothers you about the windows. An estimator will come out, measure every opening, check the masonry or framing around it, and give you a written price. There is no charge for the visit. We are licensed, bonded and insured, with more than 25 years of Chicago window replacement behind us.
 
-Our crews also work in [Chinatown and the nearby South Side](/neighborhoods/chinatown), on the [Near West Side](/neighborhoods/near-west-side), and in [Brighton Park and Archer Heights](/neighborhoods/brighton-park). You can see [every area we cover](/neighborhoods/). To book, dial (312) 899-6643 or [fill out the estimate form](/contact).
+Our crews also work in [Chinatown and the nearby South Side](/neighborhoods/chinatown), on the [Near West Side](/neighborhoods/near-west-side), and in [Brighton Park and Archer Heights](/neighborhoods/brighton-park). You can see [every area we cover](/neighborhoods/). To book, call (312) 899-6643 or [fill out the estimate form](/contact).

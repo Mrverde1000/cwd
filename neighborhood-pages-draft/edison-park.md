@@ -6,15 +6,16 @@ title: "Edison Park & Norwood Park Window and Door Replacement | Chicago"
 description: "Window and door replacement for Edison Park and Norwood Park homes: bungalows, Georgians, Tudors, Victorians and Northwest Highway restaurants. (312) 899-6643."
 h1: "Edison Park and Norwood Park window and door replacement"
 subhead: "Bungalows, Georgians, Tudors, Victorian houses and the restaurants along Northwest Highway"
+zip_codes: "60631"
 primary_keyword: "window replacement Edison Park"
 secondary_keywords: "Norwood Park windows and doors, Georgian home window replacement, Tudor casement windows, Victorian house windows, entry doors Edison Park, restaurant patio doors Northwest Highway"
 ---
 
-Edison Park and Norwood Park are as far northwest as Chicago goes, and they feel more like the suburbs next door than like the city. Lawns are wide, garages face alleys, and many of the neighbors are police officers, firefighters and teachers who are required to live inside the city limits. The houses are well kept, and their windows are worth doing properly.
+Edison Park and Norwood Park are as far northwest as Chicago goes, and they feel more like the suburbs next door than like the city. Lawns are wide, garages face alleys, and many of the neighbors are police officers, firefighters and teachers who are required to live inside the city limits. The houses are well kept.
 
-## The oldest house in Chicago
+## Old Norwood Park and its Victorian houses
 
-The Noble-Seymour-Crippen House on Newark Avenue was begun in 1833, which makes it the oldest building still standing in the city. The streets around it were laid out in the decades after the Civil War with a circular drive at the center, and they are a National Register historic district of Victorian and Queen Anne houses.
+The Noble-Seymour-Crippen House on Newark Avenue was begun in 1833 and is generally considered the oldest building still standing in the city. The streets around it were laid out in the decades after the Civil War with a circular drive at the center, and they are a National Register historic district of Victorian and Queen Anne houses.
 
 Those houses have tall, narrow windows, bays, and porches with their own doors and sidelights. Wood or clad-wood replacements in the right proportions keep them looking their age. We also rebuild the exterior casing where it has rotted, since the trim is a big part of how a Victorian window looks.
 
@@ -24,7 +25,7 @@ Most of both neighborhoods was built between the 1920s and the 1950s. Edison Par
 
 Tudor casements are the trickiest. The originals were often steel with small leaded panes, and they leak air around the whole frame. New casements with simulated divided lites keep the look and seal properly.
 
-Georgians are simpler. They have evenly spaced double-hungs in brick openings, new units go in quickly, and you feel the gain in comfort right away. Our post on [replacement window styles](/blog/blog/2015/03/07/replacement-windows-styles/) compares the main types.
+Georgians are simpler. They have evenly spaced double-hungs in brick openings, new units go in quickly, and you feel the gain in comfort right away. We compare the main types in [replacement window styles](/blog/blog/2015/03/07/replacement-windows-styles/).
 
 ## Under the O'Hare flight paths
 
@@ -38,9 +39,9 @@ A new front door changes how a house looks from the street more quickly than any
 
 Edison Park's restaurant row along Northwest Highway and Oliphant Avenue, next to the Metra station, is busy most nights. Restaurants there want doors that open to sidewalk seating in summer and a front that holds heat in winter.
 
-We install storefront framing, insulated glass, and French or sliding doors for patios, and we work in the morning before the kitchens open. Our [restaurant and storefront glass work](/services) is described in more detail elsewhere on the site.
+We install storefront framing, insulated glass, and French or sliding doors for patios, and we work in the morning before the kitchens open. You can read more about our [storefront glass and commercial door work](/services).
 
-Edison Park and Norwood Park homeowners can ask us for:
+Our work in Edison Park and Norwood Park includes:
 
 - Proportioned wood windows for Old Norwood Park Victorians
 - Casement windows for Tudors
@@ -50,8 +51,8 @@ Edison Park and Norwood Park homeowners can ask us for:
 
 ## How we work
 
-Chicago Windows & Doors does one thing: window and door replacement. We have no roofing or siding division. The estimators and installers are specialists, and the installers are employees who train with Pella, Andersen, Marvin and JELD-WEN. Every job gets a project manager, a written scope and a final walkthrough. Read more about [our window and door specialists](/about).
+Chicago Windows & Doors only does window and door replacement. We have no roofing or siding division. The estimators and installers are specialists, and the installers are employees who train with Pella, Andersen, Marvin and JELD-WEN. Every job gets a project manager, a written scope and a final walkthrough. Read more about [our window and door specialists](/about).
 
 ## Free estimates
 
-We come to the house, measure, and leave a written proposal. Nearby we also serve [Edgebrook and Sauganash](/neighborhoods/edgebrook) and the suburb of [Des Plaines](/neighborhoods/des-plaines). Dial (312) 899-6643 and ask for an estimator, or [book a visit](/contact).
+We come to the house, measure, and leave a written proposal. Nearby we also serve [Edgebrook and Sauganash](/neighborhoods/edgebrook) and the suburb of [Des Plaines](/neighborhoods/des-plaines). Call (312) 899-6643 and ask for an estimator, or [book a visit](/contact).

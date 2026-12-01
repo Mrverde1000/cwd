@@ -2,10 +2,11 @@
 slug: river-north
 area: "River North"
 url: "/neighborhoods/river-north"
-title: "River North Window & Door Replacement | Lofts, Condos, Storefronts"
+title: "Window & Door Replacement in River North, Chicago | Lofts & Condos"
 description: "Window replacement and door installation in River North: timber lofts, condo towers, gallery and restaurant storefronts. Sound-control glass. (312) 899-6643."
 h1: "River North window replacement and door installation"
 subhead: "Loft sash, condo tower glass and storefronts from the river to Chicago Avenue"
+zip_codes: "60654, 60610"
 primary_keyword: "window replacement River North"
 secondary_keywords: "River North door installation, loft windows Chicago, soundproof windows Chicago, storefront glass River North, condo balcony doors, gallery storefront glass"
 ---
@@ -26,7 +27,7 @@ We replace storefront framing and glass, entry doors, and the hardware that take
 
 ## Noise from Hubbard Street, the feeder ramps and the 'L'
 
-River North is loud. Bars on Hubbard run late, the Ohio and Ontario ramps carry expressway traffic into the neighborhood, and the Brown and Purple Line tracks cut through near Franklin Street.
+River North is loud. Bars on Hubbard run late, the Ohio and Ontario ramps carry expressway traffic in and out of the neighborhood, and the Brown and Purple Line tracks cut through near Franklin Street.
 
 Ordinary double-pane glass blocks some of that. Laminated glass, or two panes of different thickness, blocks more. Installation matters as much as the glass, because sound gets in through the same gaps that air does. Ask us about sound ratings if your bedroom faces any of those streets.
 
@@ -48,4 +49,4 @@ What we install in River North:
 
 Every proposal starts with a site visit and field measurements. As authorized dealers for Marvin, JELD-WEN, Pella and Andersen, we can price more than one option for the same opening. Our page on [condo, high-rise and storefront window services](/services) goes into more detail, and the main [Chicago Windows & Doors](/) page covers who we are and the property types we take on.
 
-We also cover [Streeterville](/neighborhoods/streeterville) to the east, the [Gold Coast and Old Town](/neighborhoods/near-north-side) to the north, and the [Loop](/neighborhoods/loop) across the river. To set up a free estimate in River North, (312) 899-6643 is the quickest route, though you can also [send us a note](/contact).
+We also cover [Streeterville](/neighborhoods/streeterville) to the east, the [Gold Coast and Old Town](/neighborhoods/near-north-side) to the north, and the [Loop](/neighborhoods/loop) across the river. The quickest way to set up a free estimate in River North is to call (312) 899-6643, though you can also [send us a note](/contact).

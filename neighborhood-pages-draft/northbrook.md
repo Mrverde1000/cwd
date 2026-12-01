@@ -6,6 +6,7 @@ title: "Northbrook Window & Door Replacement | Northbrook, IL"
 description: "Northbrook, IL window replacement and door installation for homes, offices and retail. Energy upgrades, fire-rated doors, free estimates. (312) 899-6643."
 h1: "Northbrook window replacement and door installation"
 subhead: "Ranches, split-levels and newer homes, and the office buildings along Skokie Boulevard, Dundee and Willow"
+zip_codes: "60062"
 primary_keyword: "window replacement Northbrook IL"
 secondary_keywords: "Northbrook windows and doors, office window replacement Northbrook, fire-rated doors, commercial window ratings, replacement windows Northbrook, patio doors Northbrook"
 ---
@@ -32,11 +33,11 @@ Northbrook Court is slated for redevelopment. The village's other retail is spre
 
 Most houses here are ranches, split-levels and colonials from the 1950s to the 1980s, with larger homes built since on teardown lots. The older ones were built with wood windows and aluminum storms, or with early double-pane units that have lost their seals.
 
-Replacement with low-e insulated glass meets the current Illinois energy code and makes the rooms along the north wall comfortable again. We install double-hung, casement, slider, bay and picture windows, and entry, patio and storm doors.
+We specify replacement units with low-e insulated glass to meet the current energy code, and they make the rooms along the north wall comfortable again. We install double-hung, casement, slider, bay and picture windows, and entry, patio and storm doors.
 
 Colonials from the 1970s and 1980s often have wood casements with snap-in grilles and a bay window at the front. The bay's seat board and roof are where leaks begin, so we inspect both before quoting.
 
-Northbrook, commercial and residential:
+Our Northbrook work includes:
 
 - Glass replacement and window system replacement for office buildings
 - Labeled fire-rated door and frame assemblies
@@ -50,6 +51,6 @@ Send an RFP or a set of drawings to our commercial estimating team. We reply wit
 
 ## For homeowners
 
-We measure in person and write a proposal that states the product, the installation method, the timeline and the warranty terms. It costs you nothing.
+We measure in person and write a free proposal that states the product, the installation method, the timeline and the warranty terms.
 
-Other North Shore communities we serve include [Glenview](/neighborhoods/glenview), [Highland Park](/neighborhoods/highland-park) and [Libertyville](/neighborhoods/libertyville). Northbrook inquiries go to (312) 899-6643, or you can [submit your project details](/contact).
+Other northern suburbs we serve include [Glenview](/neighborhoods/glenview), [Highland Park](/neighborhoods/highland-park) and [Libertyville](/neighborhoods/libertyville). For a Northbrook project, call (312) 899-6643 or [submit your project details](/contact).

@@ -6,11 +6,12 @@ title: "Portage Park Window & Door Replacement | Chicago Bungalow Windows"
 description: "Portage Park window replacement and door installation for brick bungalows, two-flats and Irving Park Road storefronts. Free in-home estimates. (312) 899-6643."
 h1: "Portage Park window replacement and door installation"
 subhead: "Brick bungalows, two-flats, frame houses and the storefronts of Irving Park Road and Central Avenue"
+zip_codes: "60641, 60634, 60630"
 primary_keyword: "window replacement Portage Park"
 secondary_keywords: "Chicago bungalow windows, Portage Park doors, bay window replacement, art glass bungalow windows, dormer windows, storefront glass Irving Park Road"
 ---
 
-The Portage Park Bungalow Historic District has 189 brick bungalows built between 1915 and 1930, and the blocks around it have hundreds more that never made a list. This is bungalow country, and most window work here follows from how a bungalow is built.
+The Portage Park Bungalow Historic District has 189 brick bungalows built between 1915 and 1930, and the blocks around it have hundreds more that never made a list. Most houses here are bungalows, and most window work here follows from how a bungalow is built.
 
 ## How a bungalow uses windows
 
@@ -40,7 +41,7 @@ Not sure whether your windows need replacing yet? Our post [Window replacement i
 
 The shopping streets here are lined with one- and two-story brick storefronts. Many have terra cotta fronts from the 1920s and aluminum storefront framing from the 1960s. We replace the framing and glass, leave the terra cotta alone, and install new doors. The commercial side of the business is described under [storefront glass and commercial doors](/services).
 
-A Portage Park bungalow checklist:
+Our Portage Park work includes:
 
 - Front bay and living room windows
 - Sash and frames around original art glass
@@ -52,6 +53,6 @@ A Portage Park bungalow checklist:
 
 An estimator comes to your house, measures each opening, checks sills and trim for rot, and talks through what you want: lower bills, less noise, easier cleaning, or all of it. The written proposal that follows states the product, the schedule and the warranty. There is no charge and no obligation.
 
-We sell and install four brands, JELD-WEN, Pella, Andersen and Marvin, and our installers are trained by those manufacturers. You can read about [25 years of window and door expertise](/about) for the background.
+We sell and install four brands, JELD-WEN, Pella, Andersen and Marvin, and our installers are trained by those manufacturers. The [about page](/about) has the company's background.
 
-The [Six Corners](/neighborhoods/six-corners) shopping district at the east end of the neighborhood has its own page. North of here we cover [Jefferson Park](/neighborhoods/jefferson-park), and to the southeast, [Logan Square](/neighborhoods/logan-square). To schedule, use (312) 899-6643 or [pick a time online](/contact).
+The [Six Corners](/neighborhoods/six-corners) shopping district at the east end of the neighborhood has its own page. We also work in [Jefferson Park](/neighborhoods/jefferson-park) to the north and [Logan Square](/neighborhoods/logan-square) to the southeast. To schedule, call (312) 899-6643 or [pick a time online](/contact).

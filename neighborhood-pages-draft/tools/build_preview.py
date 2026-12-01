@@ -25,7 +25,7 @@ GROUPS = [
     ("Northwest Side", ["logan-square", "wicker-park", "goose-island", "albany-park", "portage-park",
                         "six-corners", "jefferson-park", "norwood-park", "edison-park", "edgebrook"]),
     ("West and South Sides", ["near-west-side", "lawndale", "pilsen", "chinatown", "bronzeville",
-                              "hyde-park", "brighton-park", "morgan-park"]),
+                              "hyde-park", "brighton-park"]),
     ("Suburbs", ["evanston", "skokie", "lincolnwood", "morton-grove", "glenview", "northbrook",
                  "des-plaines", "kenilworth", "highland-park", "lake-forest", "libertyville"]),
 ]
@@ -99,7 +99,7 @@ def load():
         data.append({
             "slug": slug, "area": meta["area"], "url": meta["url"], "title": meta["title"],
             "description": meta["description"], "h1": meta["h1"], "subhead": meta["subhead"],
-            "primary": meta["primary_keyword"], "secondary": meta["secondary_keywords"],
+            "primary": meta["primary_keyword"], "secondary": meta["secondary_keywords"], "zips": meta.get("zip_codes", ""),
             "words": len(words(plain(body))),
             "shared_all": round(100 * len(sh[slug] & others) / max(1, len(sh[slug])), 1),
             "shared_pair": round(100 * worst[0], 1), "closest": worst[1],
@@ -197,7 +197,7 @@ function page(slug){
   <div class="t">${esc(p.title)}</div><div class="d">${esc(p.description)}</div>
   <div class="meta"><div><b>${p.words}</b>body words</div><div><b>${p.title.length}</b>title characters</div><div><b>${p.description.length}</b>description characters</div>
   <div><b>${p.shared_all}%</b>shared with other pages</div><div><b>${p.links}</b>internal links</div></div>
-  <p class="kw"><b>Main keyword:</b> ${esc(p.primary)}<br><b>Supporting keywords:</b> ${esc(p.secondary)}</p></div>
+  <p class="kw"><b>Zip codes served:</b> ${esc(p.zips)}<br><b>Main keyword:</b> ${esc(p.primary)}<br><b>Supporting keywords:</b> ${esc(p.secondary)}</p></div>
   <article>${p.html}</article>
   <div class="pager"><a href="#${prev.slug}"><small>Previous</small>${esc(prev.area)}</a><a href="#${next.slug}"><small>Next</small>${esc(next.area)}</a></div>`;
 }
@@ -257,11 +257,11 @@ def build_index(data):
            "with all the other pages combined." % (len(data), min(w), max(w), sum(w),
                                                 max(d["shared_pair"] for d in data), max(d["shared_all"] for d in data)), ""]
     out += ["## Titles, keywords and checks", "",
-            "| Page | Title tag | Main keyword | Words | Shared with all other pages | Closest page |",
-            "|---|---|---|---:|---:|---|"]
+            "| Page | Zip codes served | Title tag | Main keyword | Words | Shared with all other pages | Closest page |",
+            "|---|---|---|---|---:|---:|---|"]
     for d in data:
-        out.append("| [%s](%s.md) | %s | %s | %d | %.1f%% | %s, %.1f%% |" % (
-            d["area"], d["slug"], d["title"].replace("|", "\\|"), d["primary"], d["words"], d["shared_all"],
+        out.append("| [%s](%s.md) | %s | %s | %s | %d | %.1f%% | %s, %.1f%% |" % (
+            d["area"], d["slug"], d["zips"], d["title"].replace("|", "\\|"), d["primary"], d["words"], d["shared_all"],
             by[d["closest"]]["area"] if d["closest"] in by else "", d["shared_pair"]))
     inbound = {d["slug"]: [] for d in data}
     for d in data:

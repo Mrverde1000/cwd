@@ -2,10 +2,11 @@
 slug: near-north-side
 area: "Near North Side"
 url: "/neighborhoods/near-north-side"
-title: "Gold Coast & Old Town Window and Door Replacement | Near North Side"
+title: "Gold Coast & Old Town Window and Door Replacement | Chicago"
 description: "Window and door replacement for Gold Coast co-ops, Old Town cottages and row houses, and Oak Street storefronts. Landmark district work welcome. (312) 899-6643."
 h1: "Window and door replacement on the Near North Side"
 subhead: "Gold Coast co-ops, Old Town cottages and the storefronts of Oak, Wells and Division"
+zip_codes: "60610, 60611, 60614"
 primary_keyword: "window replacement Gold Coast Chicago"
 secondary_keywords: "Old Town window replacement, Near North Side windows and doors, historic window replacement Chicago, co-op window replacement, wood windows, entry door replacement"
 ---
@@ -14,7 +15,7 @@ A few blocks on the Near North Side can take you past an 1870s cottage, a limest
 
 ## Landmark blocks: Astor Street and the Old Town Triangle
 
-Both the Astor Street District and the Old Town Triangle District are Chicago Landmark districts. Replacing a window or front door that faces the street in either one means a review by the Commission on Chicago Landmarks as part of the permit.
+The Astor Street District in the Gold Coast and the Old Town Triangle District, just north of North Avenue, are both Chicago Landmark districts. Replacing a window or front door that faces the street in either one means a review by the Commission on Chicago Landmarks as part of the permit.
 
 Reviewers expect new units to match the originals in proportion, profile and the pattern of the glass. In practice that points to wood or aluminum-clad wood windows with the right sash dimensions, and to entry doors that keep their transoms and sidelights. We measure, draw and document the replacement so the application goes in complete.
 
@@ -34,7 +35,7 @@ Boards usually publish a window standard, and replacements have to meet it down 
 
 Many shops on Oak Street occupy converted townhouses, so the storefront has to fit a residential facade. On Wells Street and around Division, restaurants and bars need entry doors that survive constant traffic and still close tight in winter. We install storefront glass, aluminum and wood entrance doors, and fire-rated hollow metal doors for commercial tenants.
 
-On the Near North Side, that adds up to:
+Our Near North Side work includes:
 
 - Wood and aluminum-clad wood windows for landmark facades
 - Custom arched and oversized units for row houses
@@ -50,4 +51,4 @@ We write proposals after seeing the building in person. Each one states the prod
 
 ## Nearby areas and estimates
 
-We also serve [Lincoln Park](/neighborhoods/lincoln-park) to the north, [Streeterville](/neighborhoods/streeterville) to the east and [River North](/neighborhoods/river-north) to the south. Read about our [historic, residential and commercial window work](/services). When you are ready, (312) 899-6643 gets you an estimator, or you can [schedule a free estimate](/contact) for your Near North Side home or building online.
+We also serve [Lincoln Park](/neighborhoods/lincoln-park) to the north, [Streeterville](/neighborhoods/streeterville) to the southeast and [River North](/neighborhoods/river-north) to the south. You can read about our [historic, residential and commercial window work](/services). When you are ready, call (312) 899-6643 for an estimator, or [schedule a free estimate](/contact) for your Near North Side home or building online.

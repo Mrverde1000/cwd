@@ -6,6 +6,7 @@ title: "Morton Grove Window & Door Replacement | Morton Grove, IL"
 description: "Morton Grove, IL window replacement and door installation for ranches, split-levels and Cape Cods, plus Dempster Street businesses. (312) 899-6643."
 h1: "Morton Grove window replacement and door installation"
 subhead: "Ranches, raised ranches, Cape Cods and split-levels, and the businesses along Dempster, Waukegan and Lincoln"
+zip_codes: "60053"
 primary_keyword: "window replacement Morton Grove IL"
 secondary_keywords: "Morton Grove windows and doors, slider window replacement, raised ranch windows, basement windows, patio doors Morton Grove, storefront glass Dempster Street"
 ---
@@ -16,7 +17,7 @@ Forest preserves run through the middle of Morton Grove along the North Branch o
 
 Postwar builders in Morton Grove favored horizontal windows. Bedrooms got aluminum or wood sliders, kitchens got an awning window over the sink, and the living room got a picture window.
 
-Aluminum sliders from that period have no insulation in the frame and run on worn tracks. Newer vinyl and fiberglass sliders have insulated frames, sash that lift out for cleaning, and weep holes that drain rain out of the track. Those small slots along the bottom of the frame do more than their size suggests. When they clog, water backs up into the wall. Our post on [how weep holes work](/blog/blog/2017/07/24/how-weep-holes-work-and-their-purpose/) explains what to check.
+Aluminum sliders from that period have no insulation in the frame and run on worn tracks. Newer vinyl and fiberglass sliders have insulated frames, sash that lift out for cleaning, and weep holes that drain rain out of the track. When those small slots along the bottom of the frame clog, water backs up into the wall. We explain what to check in [how weep holes work](/blog/blog/2017/07/24/how-weep-holes-work-and-their-purpose/).
 
 ## Raised ranches and split-levels
 
@@ -36,9 +37,9 @@ Most of these houses have a front door facing the street, a side door by the dri
 
 Dempster Street is Morton Grove's main commercial street, and Sawmill Station, the retail and apartment development at Dempster and Waukegan, has changed its western end. Older strip centers and standalone buildings along both roads have aluminum storefronts from the 1960s and 1970s.
 
-We replace framing and glass, entrance doors and rear steel doors, and we install tenant storefronts in new buildings for contractors. Near the Metra station off Lincoln Avenue, the newer condo and townhome buildings are reaching the age where sliding doors and insulated glass start to need service. Both kinds of work are covered under [window and door replacement services](/services).
+We replace framing and glass, entrance doors and rear steel doors, and we install tenant storefronts in new buildings for contractors. Near the Metra station off Lincoln Avenue, the condo and townhome buildings from the 2000s now need service on their sliding doors and insulated glass. Both kinds of work are covered under [window and door replacement services](/services).
 
-Morton Grove replacements we handle:
+Our Morton Grove work includes:
 
 - Slider, awning and picture windows
 - Lower-level windows in raised ranches and split-levels
@@ -54,4 +55,4 @@ Morton Grove issues its own building permits. Before we place an order, we find 
 
 Estimates are free and happen at your house. Our estimator measures, inspects and explains, then sends a written proposal that covers the product, the labor and the warranty. Our installers work for us directly and are trained by JELD-WEN, Andersen, Pella and Marvin. You can read about [our in-house installation teams](/about).
 
-Nearby we serve [Skokie](/neighborhoods/skokie), [Glenview](/neighborhoods/glenview) and [Lincolnwood](/neighborhoods/lincolnwood). Call during the week, (312) 899-6643, or [send a request any time](/contact).
+Nearby we serve [Skokie](/neighborhoods/skokie), [Glenview](/neighborhoods/glenview) and [Lincolnwood](/neighborhoods/lincolnwood). Call (312) 899-6643 during the week, or [send a request any time](/contact).

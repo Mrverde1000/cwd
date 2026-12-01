@@ -6,13 +6,14 @@ title: "Lake Forest Window & Door Replacement | Lake Forest, IL"
 description: "Lake Forest, IL window replacement and door installation for estate homes, historic houses and Market Square storefronts. Wood windows. (312) 899-6643."
 h1: "Lake Forest window replacement and door installation"
 subhead: "Estate houses, historic homes, newer subdivisions and the storefronts of Market Square and Western Avenue"
+zip_codes: "60045"
 primary_keyword: "window replacement Lake Forest IL"
 secondary_keywords: "Lake Forest windows and doors, historic window replacement Lake Forest, steel casement replacement, French doors, simulated divided lite windows, storefront glass Market Square"
 ---
 
 Market Square in Lake Forest opened in 1916 and is often described as the first planned shopping center in the United States. Howard Van Doren Shaw designed it. He, David Adler and their peers designed many of the estates east of the tracks as well. Lake Forest has protected that inheritance carefully, and anyone replacing windows or doors here needs to know how the city's review works.
 
-## Review comes first
+## City review
 
 Lake Forest's Historic Preservation Commission reviews exterior changes to local landmarks and to properties in the city's historic districts. It issues a Certificate of Appropriateness when it approves a proposal. Other properties may go before the Building Review Board.
 
@@ -22,13 +23,13 @@ In practice, reviewers ask whether original windows can be restored. Where repla
 
 The large houses east of Green Bay Road were built with steel casements, leaded glass, French doors by the dozen, and wood windows in sizes far beyond anything stocked today.
 
-Steel casements are narrow and elegant, and they lose heat through every inch of the frame. Thermally broken steel-look units and narrow clad-wood casements both reproduce the look with far better performance. French doors to terraces need the same care: matched pairs, proper sills, and hardware that pulls the doors tight against the weather.
+Steel casements are narrow, and they lose heat through every inch of the frame. Thermally broken steel-look units and narrow clad-wood casements both reproduce the look with far better performance. French doors to terraces need the same care: matched pairs, proper sills, and hardware that pulls the doors tight against the weather.
 
 ## Houses from the 1950s onward
 
 In the western and newer parts of town, the houses are ranches, colonials and large custom homes built from the 1950s through the 2000s. Their problems are the ordinary ones: failed seals, rotted sills on wood units, tired patio doors.
 
-Many were built with good clad-wood windows whose frames remain sound, so new sash or new glass may be all that is needed. We check before we recommend.
+Many were built with good clad-wood windows whose frames remain sound, so we check whether new sash or new glass is all that is needed.
 
 ## Houses on the lake
 
@@ -44,14 +45,14 @@ Our Lake Forest work covers:
 - Replacements for steel casement windows
 - French doors and terrace doors
 - Sash and glass replacement for newer clad-wood windows
-- Storefront glass for Market Square and Western Avenue
+- Storefront glass in historic proportions for downtown shops
 
 ## Appearance from the street
 
-Windows set the look of a house more than most owners realize until one is changed. Grille pattern, sash thickness, exterior color and even the reflectivity of the glass all show from the road. Our post on [improving the look of your house with windows](/blog/blog/2014/05/06/improving-the-look-of-your-house-with-windows/) is a useful start, and we bring samples to the estimate so you can judge them against the house itself.
+Windows do much to set the look of a house, and owners often notice only after one is changed. Grille pattern, sash thickness, exterior color and even the reflectivity of the glass all show from the road. Our post on [improving the look of your house with windows](/blog/blog/2014/05/06/improving-the-look-of-your-house-with-windows/) is a useful start, and we bring samples to the estimate so you can judge them against the house itself.
 
 ## Estimates
 
-An estimator comes to the property, surveys every opening and notes which windows are original. You receive a written proposal that names the manufacturer and product line, the installation method and the warranty. Chicago Windows & Doors has 25 years of experience and represents Marvin, Andersen, JELD-WEN and Pella. More is on our [window and door company](/) home page.
+An estimator comes to the property, surveys every opening and notes which windows are original. You receive a written proposal that names the manufacturer and product line, the installation method and the warranty. Chicago Windows & Doors has more than 25 years of experience and represents Marvin, Andersen, JELD-WEN and Pella. There is more about the company on our [home page](/).
 
-We also serve [Highland Park](/neighborhoods/highland-park) to the south, [Libertyville](/neighborhoods/libertyville) to the west, and [Kenilworth](/neighborhoods/kenilworth) farther down the shore. Our telephone, (312) 899-6643, is answered on weekdays, and estimate requests can be [made online](/contact).
+We also serve [Highland Park](/neighborhoods/highland-park) to the south, [Libertyville](/neighborhoods/libertyville) to the west, and [Kenilworth](/neighborhoods/kenilworth) farther down the shore. We answer (312) 899-6643 on weekdays, and estimate requests can be [made online](/contact).

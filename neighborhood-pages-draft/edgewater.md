@@ -2,10 +2,11 @@
 slug: edgewater
 area: "Edgewater"
 url: "/neighborhoods/edgewater"
-title: "Edgewater Window & Door Replacement | Sheridan Road Condos & Homes"
+title: "Window & Door Replacement in Edgewater, Chicago | Condos & Homes"
 description: "Window and door replacement in Edgewater: Sheridan Road high-rise condos, Lakewood Balmoral houses, two-flats and Bryn Mawr storefronts. (312) 899-6643."
 h1: "Edgewater window replacement and door installation"
 subhead: "Sheridan Road high-rises, Lakewood Balmoral houses and the storefronts of Broadway, Bryn Mawr and Granville"
+zip_codes: "60660, 60640"
 primary_keyword: "window replacement Edgewater Chicago"
 secondary_keywords: "Sheridan Road condo windows, high-rise window replacement Edgewater, Lakewood Balmoral windows, balcony door replacement, storefront glass Bryn Mawr, energy-efficient windows"
 ---
@@ -20,23 +21,23 @@ We work on these buildings two ways. For a board, we run the full program: produ
 
 If your building has hopper vents below fixed glass, a common layout here, our post on [hopper windows in mid-rise and high-rise buildings](/blog/blog/2016/07/06/hopper-windows-their-prevalence-in-mid-rise-and-high-rise-buildings/) explains how they work and what replaces them.
 
-## The Edgewater Beach Apartments and other vintage buildings
+## Vintage apartment buildings on Bryn Mawr and the lake
 
-The pink Edgewater Beach Apartments, finished in 1928 near the north end of Lake Shore Drive, is the neighborhood's best-known building. A few blocks away, the Bryn Mawr Historic District around the Belle Shore and Bryn Mawr apartment hotels is listed on the National Register.
+The pink Edgewater Beach Apartments, finished in 1928 near the north end of Lake Shore Drive, is the neighborhood's best-known building. It anchors the Bryn Mawr Historic District, which also takes in the Belle Shore and Bryn Mawr apartment hotels. The district is on the National Register, and in 2026 the city moved to make it a Chicago Landmark district as well, which brings city review of window and storefront changes.
 
-Vintage buildings like these have steel or wood windows in sizes nobody stocks. We order replacements to the opening and match the sightlines so the facade keeps its rhythm.
+Vintage buildings like these have steel or wood windows in sizes nobody stocks. For buildings of this kind, we order replacements to the opening and match the sightlines so the facade keeps its look.
 
 ## Lakewood Balmoral, Edgewater Glen and the houses west of Broadway
 
 West of Broadway the streets fill with frame and stucco houses and brick two-flats from the 1890s through the 1920s. Lakewood Balmoral is a National Register historic district.
 
-Homeowners here usually want two things that pull against each other: the look of the original wood windows and the comfort of new ones. Wood-interior, aluminum-clad units with the right grille pattern give both. For front doors we install wood and fiberglass units sized to the old frames, with new sidelights and storm doors where the house had them.
+Homeowners here usually want the look of the original wood windows and the comfort of new ones. Wood-interior, aluminum-clad units with the right grille pattern give both. For front doors we install wood and fiberglass units sized to the old frames, with new sidelights and storm doors where the house had them.
 
 ## Storefronts on Broadway, Bryn Mawr and Granville
 
 Edgewater's shopping streets are short and busiest near the Red Line stops. We replace storefront glass and framing, hang new entry doors, and install fire-rated hollow metal doors at rear exits. Lake moisture is hard on door hardware, so we look at closers, hinges and thresholds as carefully as the glass.
 
-Edgewater services:
+Our Edgewater work includes:
 
 - Aluminum windows and sliders for Sheridan Road towers
 - Balcony door replacement

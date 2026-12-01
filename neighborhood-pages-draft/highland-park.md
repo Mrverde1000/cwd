@@ -6,11 +6,12 @@ title: "Highland Park Window & Door Replacement | Highland Park, IL"
 description: "Highland Park, IL window replacement and doors: Prairie and mid-century modern homes, ravine and lakefront houses, downtown storefronts. (312) 899-6643."
 h1: "Highland Park window replacement and door installation"
 subhead: "Prairie houses, mid-century moderns, ravine and lakefront homes, and the shops of Central Avenue and Ravinia"
+zip_codes: "60035"
 primary_keyword: "window replacement Highland Park IL"
 secondary_keywords: "Highland Park windows and doors, mid-century modern window replacement, floor to ceiling windows, wood window rot, patio doors Highland Park, storefront glass Central Avenue"
 ---
 
-Frank Lloyd Wright built the Ward W. Willits House on Sheridan Road in Highland Park in 1901, and it is often called the first great Prairie house. Architects kept coming in the decades after. Highland Park has an unusual number of mid-century modern houses with walls of glass, set among ravines that run down to the lake. All that glass and all that shade make window work here more demanding than in most suburbs.
+Frank Lloyd Wright designed the Ward W. Willits House on Sheridan Road in Highland Park in 1901, and it is often called the first great Prairie house. Architects kept coming in the decades after. Highland Park has an unusual number of mid-century modern houses with walls of glass, set among ravines that run down to the lake. All that glass and all that shade make window work here more demanding than in most suburbs.
 
 ## Mid-century modern houses
 
@@ -38,7 +39,7 @@ Downtown Highland Park, around Central Avenue and the Metra station, has two- an
 
 We replace storefront glass, framing and doors for all of them, with schedules arranged around store hours. Details are under [storefront and commercial door replacement](/services).
 
-Highland Park services, briefly:
+Our Highland Park work includes:
 
 - Insulated glass and new frames for mid-century modern houses
 - Clad-wood and fiberglass windows for shaded and lakefront lots
@@ -48,8 +49,8 @@ Highland Park services, briefly:
 
 ## Materials and manufacturers
 
-No single product suits every house in Highland Park. A Prairie house wants wood casements, a modern house wants narrow frames and large fixed lites, and a 1980s colonial wants reliable clad-wood double-hungs. We are dealers for Pella, JELD-WEN, Andersen and Marvin and choose among their lines by house.
+Houses in Highland Park need different products: wood casements for a Prairie house, narrow frames and large fixed lites for a modern one, and reliable clad-wood double-hungs for a 1980s colonial. We are dealers for Pella, JELD-WEN, Andersen and Marvin and choose among their lines by house.
 
 ## Estimates
 
-We visit, measure and inspect before pricing anything, and the proposal is free. Elsewhere on the North Shore we work in [Lake Forest](/neighborhoods/lake-forest), [Northbrook](/neighborhoods/northbrook) and [Kenilworth](/neighborhoods/kenilworth), and you can see [all our service areas](/neighborhoods/). Highland Park estimates are scheduled through (312) 899-6643. You can also [send us the details online](/contact).
+We visit, measure and inspect before pricing anything, and the proposal is free. Nearby we work in [Lake Forest](/neighborhoods/lake-forest), [Northbrook](/neighborhoods/northbrook) and [Kenilworth](/neighborhoods/kenilworth), and you can see [all our service areas](/neighborhoods/). To schedule a Highland Park estimate, call (312) 899-6643 or [send us the details online](/contact).

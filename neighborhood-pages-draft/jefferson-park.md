@@ -2,15 +2,16 @@
 slug: jefferson-park
 area: "Jefferson Park"
 url: "/neighborhoods/jefferson-park"
-title: "Jefferson Park Window & Door Replacement | Homes & Storefronts"
+title: "Window & Door Replacement in Jefferson Park, Chicago | Homes, Shops"
 description: "Jefferson Park window replacement and doors: bungalows, Georgians, frame houses, Milwaukee Avenue storefronts. Sound-reducing glass. (312) 899-6643."
 h1: "Jefferson Park window replacement and door installation"
 subhead: "Bungalows, Georgians, frame houses and the storefronts around the transit center"
+zip_codes: "60630"
 primary_keyword: "window replacement Jefferson Park Chicago"
 secondary_keywords: "Jefferson Park windows and doors, sound reducing windows Kennedy Expressway, bungalow windows, frame house window replacement, storm doors, storefront glass Milwaukee Avenue"
 ---
 
-Jefferson Park calls itself the Gateway to Chicago, and a lot of traffic takes that literally. The Kennedy Expressway runs through the middle of the neighborhood with the Blue Line in its median, Metra trains stop at the transit center, and planes headed for O'Hare cross overhead. If you live here, your windows have two jobs: keep the weather out and keep the noise down. We install windows that do both.
+Jefferson Park calls itself the Gateway to Chicago, and a lot of traffic takes that literally. The Kennedy Expressway runs through the middle of the neighborhood with the Blue Line in its median, Metra trains stop at the transit center, and planes headed for O'Hare cross overhead. If you live here, your windows have to keep the noise down as well as the weather out, and we install windows that do both.
 
 ## Windows that cut noise
 
@@ -22,7 +23,7 @@ The frame and the installation count just as much. Foam and sealant around the p
 
 Most of Jefferson Park's houses were built between 1915 and 1955. Brick bungalows came first, then brick Georgians and Cape Cods after the war. Bungalows have their large windows at the front and small ones along the sides. Georgians have evenly spaced double-hungs, usually with shutters.
 
-In both, original wood windows behind aluminum storm panels are still common. So are first-generation vinyl replacements from the 1980s and 1990s that have yellowed, warped or lost their seals. Either kind is ready to go.
+In both, original wood windows behind aluminum storm panels are still common. So are first-generation vinyl replacements from the 1980s and 1990s that have yellowed, warped or lost their seals. Either kind is due for replacement.
 
 ## Frame houses near the old village center
 
@@ -32,13 +33,13 @@ Under the siding, window openings may have been shrunk or shifted to suit an ear
 
 ## Entry doors and storm doors
 
-A new entry door with a tight threshold, and a storm door in front of it, stops the draft you feel across the living room floor. We install steel, fiberglass and wood entry doors and storm doors with full glass or ventilating screens. Back doors and side doors get the same attention as the front.
+A new entry door with a tight threshold, and a storm door in front of it, stops the draft you feel across the living room floor. We install steel, fiberglass and wood entry doors and storm doors with full glass or ventilating screens. We replace back doors and side doors as well as the front.
 
 ## Milwaukee Avenue, Lawrence Avenue and Higgins
 
 The storefronts around the transit center serve commuters, and the Copernicus Center on Lawrence, in the old Gateway Theatre, anchors the Polish businesses nearby. These are mostly one- and two-story brick buildings with aluminum fronts. We replace framing, glass and doors, and we can add laminated glass to cut street and train noise inside a shop or office. See [commercial storefront replacement](/services) for more on that work.
 
-Jefferson Park jobs range across:
+Our Jefferson Park work includes:
 
 - Sound-reducing windows for homes near the Kennedy, the Blue Line and Metra
 - Double-hung replacements for bungalows and Georgians
@@ -50,6 +51,6 @@ Jefferson Park jobs range across:
 
 Chicago winters and summers are both hard on windows, and our post on [Chicago weather and its effects on windows](/blog/blog/2016/08/16/chicago-weather-the-effects-on-windows/) explains what the freeze-thaw cycle does to frames and seals.
 
-To find out what your house needs, ask for a free estimate. We measure in person and put the price in writing. Chicago Windows & Doors is licensed, bonded and insured, and it has spent a quarter century replacing Chicago windows. All the areas we cover are on the [list of neighborhoods](/neighborhoods/).
+To find out what your house needs, ask for a free estimate. We measure in person and put the price in writing. We are licensed, bonded and insured, and we have been replacing windows in Chicago for more than 25 years. All the areas we cover are on the [list of neighborhoods](/neighborhoods/).
 
-Close to Jefferson Park, we work in [Portage Park](/neighborhoods/portage-park), around [Norwood Park and O'Hare](/neighborhoods/norwood-park), and in [Edgebrook and Sauganash](/neighborhoods/edgebrook). Ask for a Jefferson Park estimate by phone, (312) 899-6643, or [online](/contact).
+Close to Jefferson Park, we work in [Portage Park](/neighborhoods/portage-park), around [Norwood Park and O'Hare](/neighborhoods/norwood-park), and in [Edgebrook and Sauganash](/neighborhoods/edgebrook). For a Jefferson Park estimate, call (312) 899-6643 or [ask online](/contact).

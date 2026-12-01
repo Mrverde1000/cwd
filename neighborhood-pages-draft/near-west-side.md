@@ -6,17 +6,18 @@ title: "Near West Side Window & Door Replacement | Chicago Medical District"
 description: "Near West Side window and door replacement: Tri-Taylor and Jackson Boulevard row houses, University Village townhomes, clinics, storefronts. (312) 899-6643."
 h1: "Window and door replacement on the Near West Side"
 subhead: "Little Italy, Tri-Taylor, the Medical District and the blocks around the United Center"
+zip_codes: "60607, 60612, 60608"
 primary_keyword: "window replacement Near West Side Chicago"
 secondary_keywords: "Little Italy windows and doors, Tri-Taylor window replacement, Medical District commercial doors, University Village townhome windows, hollow metal doors, storefront glass Taylor Street"
 ---
 
-The Near West Side holds a hospital district, a university, an arena and several of the oldest row-house blocks in the city. Our window and door customers here are homeowners in Little Italy and Tri-Taylor, townhome and condo owners at University Village, and the clinics, offices and restaurants that serve everyone else.
+The Near West Side holds a hospital district, a university, an arena and several of the oldest row-house blocks in the city. Our window and door customers here are homeowners in Little Italy and Tri-Taylor, townhome and condo owners at University Village, and the neighborhood's clinics, offices and restaurants.
 
 ## Row houses on Jackson Boulevard and in Tri-Taylor
 
-The Jackson Boulevard District is a Chicago Landmark district of row houses from the 1870s through the 1890s. Tri-Taylor, farther west, is a National Register historic district of brick row houses and two-flats from the same decades.
+The Jackson Boulevard District, a city landmark district, is made up of row houses from the 1870s through the 1890s. Tri-Taylor, farther west, is on the National Register for its brick row houses and two-flats from the same decades.
 
-These buildings have tall, narrow windows, often with a segmental arch at the top and a stone or pressed-metal hood over it. A standard rectangular replacement leaves a gap that someone fills with aluminum or plywood. Custom-shaped units cost more and look right. On Jackson Boulevard, the city reviews street-facing replacements with the permit, and we supply the drawings.
+The windows in these buildings are tall and narrow, often with a segmental arch at the top and a stone or pressed-metal hood over it. A standard rectangular replacement leaves a gap that someone fills with aluminum or plywood. Custom-shaped units cost more and look right. On Jackson Boulevard, the city reviews street-facing replacements with the permit, and we supply the drawings.
 
 ## Townhomes and condos at University Village
 
@@ -36,7 +37,7 @@ We schedule work by floor or by suite and keep dust contained. We also install t
 
 ## Taylor Street, Madison Street and the United Center blocks
 
-Taylor Street's restaurants occupy narrow storefronts with apartments above. Madison Street, east of the arena, is newer, with ground-floor retail under apartment buildings. On game and concert nights both streets fill up, so we plan deliveries and sidewalk work around the United Center calendar.
+Taylor Street's restaurants occupy narrow storefronts below apartments. Madison Street, east of the arena, is newer, with ground-floor retail under apartment buildings. On game and concert nights both streets fill up, so we plan deliveries and sidewalk work around the United Center calendar.
 
 Projects we handle on the Near West Side:
 
@@ -48,6 +49,6 @@ Projects we handle on the Near West Side:
 
 ## Pricing and scheduling
 
-For commercial buildings, send our estimating team an RFP, and a budget with a defined scope follows in 48 hours. For a house or a condo, an estimator visits and measures at no charge. Our own employees do every installation, and a project manager stays with the job through the final walkthrough. More detail is under [commercial door and window installation](/services) and in the account of [how the company operates](/about).
+For commercial buildings, send our estimating team an RFP and we will respond with a scope and budget within 48 hours. For a house or a condo, an estimator visits and measures at no charge. Our own employees do every installation, and one project manager sees the job through to the final walkthrough. There is more detail on our [commercial door and window installation](/services) page and on the page [about the company](/about).
 
-Bordering areas we cover are the [West Loop](/neighborhoods/west-loop) to the east, [Pilsen and Bridgeport](/neighborhoods/pilsen) to the south, and [Lawndale](/neighborhoods/lawndale) to the west. The number is (312) 899-6643, and you can [ask for an estimate here](/contact).
+We also work in the [West Loop](/neighborhoods/west-loop) to the east, [Pilsen and Bridgeport](/neighborhoods/pilsen) to the south, and [Lawndale](/neighborhoods/lawndale) to the west. Call (312) 899-6643, or [ask for an estimate here](/contact).

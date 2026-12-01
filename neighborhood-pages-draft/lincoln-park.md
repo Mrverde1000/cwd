@@ -2,19 +2,20 @@
 slug: lincoln-park
 area: "Lincoln Park"
 url: "/neighborhoods/lincoln-park"
-title: "Lincoln Park Window & Door Replacement | Greystones to Storefronts"
+title: "Window & Door Replacement in Lincoln Park, Chicago | Historic Homes"
 description: "Window replacement and entry doors for Lincoln Park greystones, row houses, condos and Armitage Avenue storefronts. Free in-person estimates. (312) 899-6643."
 h1: "Lincoln Park window replacement and door installation"
 subhead: "Greystones, row houses, courtyard condos and the storefronts of Armitage, Halsted and Clark"
+zip_codes: "60614"
 primary_keyword: "window replacement Lincoln Park"
 secondary_keywords: "Lincoln Park door installation, greystone window replacement, bay window replacement Chicago, historic windows Lincoln Park, entry doors, storefront glass Armitage Avenue"
 ---
 
-A walk down Fullerton or Dickens is mostly a tour of front windows. Greystones push rounded bays toward the sidewalk, row houses stack tall parlor sash above the stoop, and on Armitage the Victorian storefronts still show their plate glass. On every Lincoln Park window replacement or door installation, our aim is the same: make them work better and leave the block looking the way it does.
+A walk down Fullerton or Dickens is mostly a tour of front windows. Greystones push rounded bays toward the sidewalk, row houses stack tall parlor sash above the stoop, and on Armitage the Victorian storefronts still show their plate glass. On a Lincoln Park window replacement or door installation, we want the new units to work better and the block to look the way it does now.
 
 ## Greystone bays and parlor windows
 
-A greystone's front bay is the face of the building. The windows are tall, the limestone surround is fixed, and in a rounded bay the sash may be curved to follow the wall. None of that suits a stock replacement.
+In a greystone's front bay the windows are tall, the limestone surround is fixed, and in a rounded bay the sash may be curved to follow the wall, so a stock replacement does not suit it.
 
 We measure each opening separately, because three windows in one bay are rarely the same size, and we order units built to those numbers. Where the bay is curved, we price curved sash and a flat-sash layout and show you the difference before you decide.
 
@@ -42,12 +43,12 @@ What we replace in Lincoln Park:
 - French and sliding patio doors to decks and gardens
 - Storefront glass and commercial entrances
 
-## Masonry comes first
+## Masonry around the openings
 
-Brick and limestone move, crack and shed mortar over 130 winters. If the lintel above a window has rusted or the sill has opened up, a new window will not stay dry for long. Our estimators look at the masonry around every opening and tell you when it needs a mason before we install. Our post on [masonry condition when replacing windows](/blog/blog/2016/03/07/masonry-condition-when-replacing-windows/) shows what we check.
+Brick and limestone move, crack and shed mortar over 130 winters. If the lintel above a window has rusted or the sill has opened up, a new window will not stay dry for long. Our estimators look at the masonry around every opening and tell you when it needs a mason before we install. We show what we check in [masonry condition when replacing windows](/blog/blog/2016/03/07/masonry-condition-when-replacing-windows/).
 
 ## Products and estimates
 
-Four manufacturers stand behind what we install: JELD-WEN, Marvin, Andersen and Pella. We are an authorized dealer for each, and that range matters on a block where wood, clad wood and fiberglass each have a place. See our [residential window and door replacement](/services) page for how a job runs.
+We are an authorized dealer for JELD-WEN, Marvin, Andersen and Pella. That range matters on a block where wood, clad wood and fiberglass each have a place. See our [residential window and door replacement](/services) page for how a job runs.
 
-The same crews work in [Lakeview and Wrigleyville](/neighborhoods/lakeview), in [Old Town and the Gold Coast](/neighborhoods/near-north-side), and across the river in [Wicker Park and Bucktown](/neighborhoods/wicker-park). A free Lincoln Park estimate is a phone call away, (312) 899-6643, and you can also [book a time online](/contact).
+We also work in [Lakeview and Wrigleyville](/neighborhoods/lakeview), in [Old Town and the Gold Coast](/neighborhoods/near-north-side), and across the river in [Wicker Park and Bucktown](/neighborhoods/wicker-park). For a free Lincoln Park estimate, call (312) 899-6643 or [book a time online](/contact).

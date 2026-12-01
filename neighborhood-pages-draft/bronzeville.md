@@ -6,11 +6,12 @@ title: "Bronzeville & Oakland Window and Door Replacement | Chicago"
 description: "Bronzeville and Oakland window and door replacement: greystones, row houses, newer townhomes and storefronts on 47th and Cottage Grove. (312) 899-6643."
 h1: "Bronzeville and Oakland window and door replacement"
 subhead: "Greystones, row houses, new construction and the storefronts of 43rd, 47th and Cottage Grove"
+zip_codes: "60653, 60616, 60615"
 primary_keyword: "window replacement Bronzeville"
 secondary_keywords: "Bronzeville windows and doors, greystone window replacement Chicago, Oakland historic windows, new construction window installation, entry doors Bronzeville, storefront glass 47th Street"
 ---
 
-King Drive south of 35th Street runs past block after block of greystones. Behind it, on streets like Calumet, Giles and Prairie, are row houses, six-flats and the new brick townhomes that have filled most of the empty lots. Chicago Windows & Doors does window replacement and door installation in each kind, and on the commercial buildings coming back along 43rd, 47th and Cottage Grove.
+King Drive south of 35th Street runs past block after block of greystones. Behind it, on streets like Calumet, Giles and Prairie, are row houses, six-flats and the new brick townhomes that have filled most of the empty lots. Chicago Windows & Doors does window replacement and door installation in all of them, and in the commercial buildings coming back along 43rd, 47th and Cottage Grove.
 
 ## Greystones: repair or replace?
 
@@ -32,15 +33,15 @@ For developers and their contractors, we furnish and install new-construction pa
 
 ## IIT and the steel-and-glass tradition
 
-Mies van der Rohe designed the Illinois Institute of Technology campus on State Street, and Crown Hall, finished in 1956, is still studied for its steel-and-glass walls. The mid-century apartment and institutional buildings around it use the same vocabulary of thin metal frames and large panes.
+Mies van der Rohe designed the Illinois Institute of Technology campus on State Street, and Crown Hall, finished in 1956, is still studied for its steel-and-glass walls. The mid-century apartment and institutional buildings around it have the same thin metal frames and large panes.
 
-Replacing those windows means keeping the slim sightlines while adding a thermal break and insulated glass. That is a job for commercial aluminum systems, which we describe under [commercial aluminum window systems](/services).
+Replacing those windows means keeping the slim sightlines while adding a thermal break and insulated glass. That is a job for the systems we describe under [commercial aluminum window systems](/services).
 
 ## Storefronts on 43rd, 47th and Cottage Grove
 
 Restaurants, cafes and shops have opened along these streets in buildings both old and new. An older storefront generally wants new framing along with its glass, and often a new door, closer and threshold. In new mixed-use buildings, tenant storefronts are installed to the landlord's criteria. We do both, along with fire-rated hollow metal doors for rear exits and stairs.
 
-In Bronzeville and Oakland, our crews handle:
+Our work in Bronzeville and Oakland includes:
 
 - Parlor-floor and bay windows for greystones and row houses
 - Storm windows over original sash and art glass
@@ -52,4 +53,4 @@ In Bronzeville and Oakland, our crews handle:
 
 Nothing is priced until an estimator has seen the building, and that visit costs nothing. The proposal you receive covers product, installation method, schedule and warranty. Our lines include Andersen, Marvin, Pella and JELD-WEN, so there is usually more than one way to do the job well.
 
-South Side pages close to this one: [Hyde Park and Kenwood](/neighborhoods/hyde-park), the [South Loop](/neighborhoods/south-loop) and [Chinatown](/neighborhoods/chinatown). The main [Chicago window and door replacement](/) page tells you more about who we are. An estimator will take your call on (312) 899-6643, and the [contact page](/contact) works at any hour.
+We also work in [Hyde Park and Kenwood](/neighborhoods/hyde-park), the [South Loop](/neighborhoods/south-loop) and [Chinatown](/neighborhoods/chinatown). Our home page has more about [Chicago window and door replacement](/) and the company. To talk to an estimator, call (312) 899-6643 or use the [contact page](/contact).

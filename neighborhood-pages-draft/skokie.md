@@ -6,6 +6,7 @@ title: "Skokie Window & Door Replacement | Skokie, IL Homes & Businesses"
 description: "Skokie, IL window replacement and door installation: brick ranches, bungalows, split-levels, condos, plus Oakton and Dempster businesses. (312) 899-6643."
 h1: "Skokie window replacement and door installation"
 subhead: "Bungalows, Georgians, ranches and condos, and the offices, labs and shops from Oakton to Old Orchard"
+zip_codes: "60076, 60077"
 primary_keyword: "window replacement Skokie IL"
 secondary_keywords: "Skokie windows and doors, replacement windows Skokie, ENERGY STAR windows, office window replacement Skokie, storefront glass Oakton Street, condo sliding windows"
 ---
@@ -26,17 +27,17 @@ The 1920s blocks have brick bungalows and two-flats like those across the city l
 
 Skokie has many condo buildings from the 1960s and 1970s, three or four stories of brick with aluminum sliding windows and balcony doors. Associations usually control the exterior appearance.
 
-Sliders are the weak point. Tracks wear, interlocks loosen, and the frames have no thermal break. We replace them unit by unit to the association's standard, or throughout the building under one contract.
+Sliders are the weak point. The tracks wear and the frames have no thermal break. We replace them unit by unit to the association's standard, or throughout the building under one contract.
 
 ## Offices, labs and shops
 
 Skokie's commercial buildings are as varied as its houses. Downtown, along Oakton, the storefronts are small and close together. Dempster and Skokie Boulevard have strip centers and office buildings from the 1960s through the 1980s. The Illinois Science + Technology Park downtown holds labs and research offices, and Westfield Old Orchard anchors the north end.
 
-For commercial owners we replace storefront framing and glass, office windows, aluminum entrances and steel doors. Older office buildings with single-pane ribbon windows gain the most from thermally broken frames and insulated glass. Send drawings or an RFP and we return a budget within 48 hours. The details are under [office window and storefront replacement](/services).
+For commercial owners we handle storefront framing and glass, office windows, aluminum entrances and steel doors. Older office buildings with single-pane ribbon windows gain the most from thermally broken frames and insulated glass. Send drawings or an RFP and we return a budget within 48 hours. The details are under [office window and storefront replacement](/services).
 
-Skokie homes and businesses call on us for:
+Our Skokie work includes:
 
-- Double-hung, slider and picture windows for ranches and split-levels
+- Slider, double-hung and picture windows for ranches and split-levels
 - Bay windows and art glass sash in bungalows
 - Sliding windows and balcony doors for condos
 - New front doors and storm doors
@@ -44,10 +45,10 @@ Skokie homes and businesses call on us for:
 
 ## Village permits
 
-Skokie has its own building department and its own rules. We confirm what the village requires for your project before ordering, and we build that time into the schedule.
+Skokie's building department sets its own rules. We confirm what the village requires for your project before ordering, and we build that time into the schedule.
 
 ## Free in-home estimates
 
-An estimator comes out, measures, and explains the options without pressure. You get a written proposal, and the price in it is the price. Chicago Windows & Doors has completed more than 5,000 projects in 25 years, and its installers are employees trained by Andersen, JELD-WEN, Marvin and Pella. There is more on [the company behind the work](/about).
+An estimator comes out, measures, and explains the options without pressure. You get a written proposal, and the price in it is the price. Our installers are our own employees, trained by Andersen, JELD-WEN, Marvin and Pella. The [about page](/about) has more on how we work.
 
-Surrounding towns we cover: [Evanston](/neighborhoods/evanston) to the east, [Morton Grove](/neighborhoods/morton-grove) to the west, and [Lincolnwood](/neighborhoods/lincolnwood) to the south. Our office answers at (312) 899-6643, and the [estimate form is online](/contact).
+We also work in [Evanston](/neighborhoods/evanston) to the east, [Morton Grove](/neighborhoods/morton-grove) to the west, and [Lincolnwood](/neighborhoods/lincolnwood) to the south. Call our office at (312) 899-6643, or find the [estimate form online](/contact).

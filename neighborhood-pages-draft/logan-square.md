@@ -2,15 +2,16 @@
 slug: logan-square
 area: "Logan Square"
 url: "/neighborhoods/logan-square"
-title: "Logan Square Window & Door Replacement | Greystones, Cottages, Shops"
+title: "Window & Door Replacement in Logan Square, Chicago | Flats & Shops"
 description: "Logan Square window replacement and doors: boulevard greystones, workers' cottages, two-flats, newer condos and Milwaukee Avenue storefronts. (312) 899-6643."
 h1: "Logan Square window replacement and door installation"
 subhead: "Boulevard greystones, workers' cottages, brick two-flats and the storefronts of Milwaukee Avenue"
+zip_codes: "60647"
 primary_keyword: "window replacement Logan Square"
 secondary_keywords: "Logan Square windows and doors, greystone window replacement, workers cottage windows, condo window glass replacement, patio doors Logan Square, storefront glass Milwaukee Avenue"
 ---
 
-Logan Square has two speeds of architecture. The boulevards were built to impress, with greystone mansions and big brick two-flats facing wide lawns. The side streets were built to be affordable: frame cottages and narrow two-flats on standard city lots. Our crews do window replacement and door installation in both, and in the newer condo buildings that have filled in between them.
+Logan Square has two kinds of architecture. The boulevards were built to impress, with greystone mansions and big brick two-flats facing wide lawns. The side streets were built to be affordable: frame cottages and narrow two-flats on standard city lots. Our crews do window replacement and door installation in both, and in the newer condo buildings that have filled in between them.
 
 ## On the boulevards
 
@@ -20,11 +21,11 @@ If you replace anything visible from the boulevard, the Commission on Chicago La
 
 ## Workers' cottages and frame two-flats
 
-A workers' cottage is a story and a half tall and one room wide, with its gable facing the street. Many were built here in the 1880s and 1890s, and plenty still stand.
+A workers' cottage is narrow and a story and a half tall, with its gable facing the street. Many were built here in the 1880s and 1890s, and plenty still stand.
 
 Their window openings have settled along with the house, and most have been through one replacement already, often a cheap one. We take the old unit out down to the framing, square the opening, insulate around it and install a window that fits. The attic gable window, the one every tenant says leaks, gets the same treatment.
 
-## New construction that is not so new
+## Condos and houses from the 2000s and 2010s
 
 Condo buildings and single-family homes went up along Milwaukee and around the Blue Line stops through the 2000s and 2010s. They have large windows and sliding doors, and the earliest are reaching the age where seals fail.
 
@@ -36,7 +37,7 @@ Milwaukee Avenue runs diagonally through the neighborhood, lined with bars, rest
 
 For them we put in storefront framing with insulated glass, patio doors in French or sliding styles, and heavy-duty entry doors, starting early so the business can open on time. Details are under [storefront, patio door and window installation](/services).
 
-Logan Square homes and shops, in list form:
+Our Logan Square work includes:
 
 - Boulevard-house windows in wood or clad wood
 - Full-frame replacements in frame cottages and two-flats
@@ -48,6 +49,6 @@ Logan Square homes and shops, in list form:
 
 Three bids are only comparable if they describe the same job. Ask each company whether the price covers full-frame or insert replacement, what happens if they find rot, and who installs. Our post with [simple tips for replacement windows](/blog/blog/2014/10/17/keep-it-simple-tips-for-replacement-windows/) has more.
 
-Each estimate follows a visit and costs nothing. Chicago Windows & Doors carries Marvin, Andersen, Pella and JELD-WEN, and our installers are on our payroll.
+Our estimates are free and follow a visit to the property. We carry Marvin, Andersen, Pella and JELD-WEN, and our installers are our own employees.
 
-We also work next door in [Wicker Park and Bucktown](/neighborhoods/wicker-park), north in [Albany Park](/neighborhoods/albany-park), and northwest around [Six Corners](/neighborhoods/six-corners). Give us a ring on (312) 899-6643, or [get on the schedule](/contact) yourself.
+We also work next door in [Wicker Park and Bucktown](/neighborhoods/wicker-park), north in [Albany Park](/neighborhoods/albany-park), and northwest around [Six Corners](/neighborhoods/six-corners). Call us at (312) 899-6643, or [get on the schedule](/contact) online.

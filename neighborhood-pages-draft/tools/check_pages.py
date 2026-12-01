@@ -19,6 +19,15 @@ MIN_WORDS = 500
 MAX_SHARED = 0.10  # at most 10% of a page's phrases may appear on other pages
 
 SITE_PAGES = {"/", "/services", "/about", "/contact", "/neighborhoods/"}
+
+# Zip codes the company serves, taken from the area question on its Calendly
+# estimate form (calendly.com/windows/estimate) on 2026-12-01.
+COVERED_ZIPS = set("""
+60015 60016 60022 60025 60026 60029 60035 60043 60045 60048 60053 60062 60068 60076 60077 60082 60091 60093
+60201 60202 60203 60204 60208 60601 60602 60603 60604 60605 60606 60607 60608 60610 60611 60612 60613 60614
+60615 60616 60618 60622 60623 60625 60626 60630 60631 60632 60634 60640 60641 60642 60645 60646 60647 60653
+60654 60656 60657 60659 60660 60661 60706 60707 60712 60714
+""".split())
 BLOG_PREFIX = "/blog/blog/"
 
 BANNED = [
@@ -98,7 +107,7 @@ def main():
         for anchor, url in links:
             if url.startswith("/neighborhoods/") and url != "/neighborhoods/":
                 target = url[len("/neighborhoods/"):]
-                if target not in slugs and len(slugs) == 43:
+                if target not in slugs:
                     problems.append(f"{slug}: link to unknown page {url}")
                 if target == slug:
                     problems.append(f"{slug}: links to itself")
@@ -123,6 +132,12 @@ def main():
             problems.append(f"{slug}: no blog link")
         if "(312) 899-6643" not in body:
             problems.append(f"{slug}: phone number missing")
+        zips = [z.strip() for z in meta.get("zip_codes", "").split(",") if z.strip()]
+        if not zips:
+            problems.append(f"{slug}: no zip codes listed")
+        for z in zips:
+            if z not in COVERED_ZIPS:
+                problems.append(f"{slug}: zip code {z} is not on the covered list")
         tl, dl = len(meta.get("title", "")), len(meta.get("description", ""))
         if tl > 70:
             problems.append(f"{slug}: title is {tl} characters")
@@ -185,10 +200,9 @@ def main():
               f"shortest {min(r[1] for r in rows)}, longest {max(r[1] for r in rows)}")
         print(f"most text shared between any two pages: {worst_pair[0]:.1%} ({worst_pair[1]} vs {worst_pair[2]})")
         print(f"most text shared with all other pages combined: {max(agg.values()):.1%}")
-        if len(slugs) == 43:
-            low = [s for s in inbound if len(inbound[s]) < 2]
-            if low:
-                problems.append("pages with fewer than 2 inbound neighborhood links: " + ", ".join(sorted(low)))
+        low = [s for s in inbound if len(inbound[s]) < 2]
+        if low:
+            problems.append("pages with fewer than 2 inbound neighborhood links: " + ", ".join(sorted(low)))
     print("\nPROBLEMS:" if problems else "\nNo problems found.")
     for p in problems:
         print(" -", p)

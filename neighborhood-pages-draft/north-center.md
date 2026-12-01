@@ -6,6 +6,7 @@ title: "North Center & Ravenswood Window and Door Replacement | Chicago"
 description: "Window and door replacement in North Center, Ravenswood and Roscoe Village: frame houses, two-flats, newer homes and Lincoln Avenue storefronts. (312) 899-6643."
 h1: "North Center and Ravenswood window and door replacement"
 subhead: "Frame houses, two-flats, newer single-family homes and the old factories along the Ravenswood tracks"
+zip_codes: "60618, 60613, 60625, 60640"
 primary_keyword: "window replacement North Center Chicago"
 secondary_keywords: "Ravenswood windows and doors, Roscoe Village window replacement, replacement windows for newer homes, patio door replacement, industrial loft windows, storefront glass Lincoln Avenue"
 ---
@@ -16,7 +17,7 @@ North Center has rebuilt itself one lot at a time. On a typical block near Linco
 
 Large single-family homes have gone up across North Center and Roscoe Village since the late 1990s. Many were built with builder-grade wood or vinyl windows, and the oldest are now past 20 years. The signs are consistent: fogged glass on the south and west sides, soft wood at the bottom corners of the sash, patio doors that stick, and casement cranks that have stripped.
 
-Because the openings are modern and square, replacement is simple. The real decisions are which product to move up to, and whether to do the worst side first or the whole house at once. We price it both ways. Our post on [the best time to replace windows](/blog/blog/2016/05/21/when-is-the-best-time-to-replace-windows/) may help you plan.
+Because the openings are modern and square, replacement is simple. What is left to decide is which product to move up to, and whether to do the worst side first or the whole house at once. We price it both ways. If you are planning the timing, see our post on [the best time to replace windows](/blog/blog/2016/05/21/when-is-the-best-time-to-replace-windows/).
 
 ## Frame houses and two-flats
 
@@ -26,7 +27,7 @@ We remove what hides the frame and see what is underneath. Where the wood has ro
 
 ## Trains on two sides
 
-The Brown Line curves through the neighborhood, and Metra's Union Pacific North line runs along Ravenswood Avenue on an embankment. If you live within a block of either, you know the schedule by ear.
+The Brown Line curves through the neighborhood, and Metra trains run along Ravenswood Avenue on an embankment. If you live within a block of either, you know the schedule by ear.
 
 Laminated glass and a tight installation cut train noise noticeably. It costs more than standard glass, so we suggest it only for the rooms that face the tracks.
 
@@ -52,4 +53,4 @@ Typical North Center and Ravenswood projects:
 
 An estimator visits, measures each opening, and checks sills and flashing before recommending anything. We sell and install Pella, Marvin, Andersen and JELD-WEN, so you can compare lines for the same house. Read about [home window replacement and commercial glazing](/services), and about [the crews who do the installing](/about).
 
-Next door, we cover [Lakeview](/neighborhoods/lakeview), [Albany Park](/neighborhoods/albany-park) and [Uptown](/neighborhoods/uptown). To get a free estimate in North Center, Ravenswood or Roscoe Village, phone (312) 899-6643 or [send a request](/contact).
+We also work next door in [Lakeview](/neighborhoods/lakeview), [Albany Park](/neighborhoods/albany-park) and [Uptown](/neighborhoods/uptown). To get a free estimate in North Center, Ravenswood or Roscoe Village, call (312) 899-6643 or [send a request](/contact).
