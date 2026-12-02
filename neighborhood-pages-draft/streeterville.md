@@ -33,7 +33,7 @@ New frames separate the inside metal from the outside metal. Low-e glass with a 
 
 ## Building-wide programs for associations
 
-For associations planning a building-wide program, we assign a dedicated project manager who coordinates access to every unit, manages owner selections within the approved specification, and produces the documentation that boards and property managers require.
+We assign a dedicated project manager to each association program. The manager coordinates access to every unit, manages owner selections within the approved specification, and produces the documentation that boards and property managers require.
 
 ## Hotels, hospitals and Michigan Avenue retail
 

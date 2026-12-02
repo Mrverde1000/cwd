@@ -35,7 +35,7 @@ Replacement windows there are large, heavy and closely specified, and associatio
 
 South Michigan Avenue near Cermak was Chicago's automobile row a century ago, and its showrooms were built with wide display windows to show off the cars. Motor Row is a Chicago Landmark district, so storefront work there gets reviewed.
 
-Farther north, the ground floors of newer buildings hold restaurants, gyms and shops behind standard aluminum storefronts. We replace glass, framing and entrance doors in both. We also time deliveries around McCormick Place events and Soldier Field events, when streets close and parking disappears.
+Farther north, the ground floors of newer buildings hold restaurants, gyms and shops behind standard aluminum storefronts. We replace glass, framing and entrance doors in both. We also time deliveries around events at McCormick Place and Soldier Field, when streets close and parking disappears.
 
 ## Townhomes at Central Station and Dearborn Park
 
