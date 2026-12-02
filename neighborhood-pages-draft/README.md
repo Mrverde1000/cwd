@@ -1,6 +1,6 @@
 # Neighborhood pages: draft rewrite
 
-Status: **draft for review**. Nothing on chicagowindowsdoors.com has been changed.
+Status: **approved on 2 December 2026**. The finished pages built from these drafts are in [`../neighborhood-pages-final/`](../neighborhood-pages-final/), with upload steps. Nothing on chicagowindowsdoors.com has been changed yet.
 
 This folder holds a rewrite of 42 of the 43 neighborhood pages on the site. The Beverly and Morgan Park page is left out because that area is outside your service zip codes.
 
@@ -81,7 +81,7 @@ These are judgment calls. Each one is easy to reverse.
 
 ## What happens after you approve
 
-The site's files are not in this repository, so these drafts cannot be published from here as they stand. Once the copy is approved, the next step is to turn each draft into a finished HTML page in the site's existing design, with the title tag, meta description and structured data updated to match, ready to upload.
+The site's files are not in this repository, so these drafts cannot be published from here as they stand. The copy was approved on 2 December 2026, and each draft has been turned into a finished HTML page in the site's existing design, with the title tag, meta description and structured data updated to match. Those pages, a backup of the live pages and the upload steps are in [`../neighborhood-pages-final/`](../neighborhood-pages-final/).
 
 A few unrelated things came up while reading the live site, in case they are useful:
 
