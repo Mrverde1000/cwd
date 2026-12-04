@@ -1,6 +1,6 @@
 # Neighborhood pages, ready to upload
 
-These are the 42 rewritten neighborhood pages as finished HTML, built in the live site's own template and tested. **They are not on the server yet.** The session that built them has no login for the web server, so the upload has to be done in Plesk, or from a computer that has server access.
+These are the 42 rewritten neighborhood pages as finished HTML, built in the live site's own template and tested. **They are not on the server yet.** The Claude session that built them runs in the cloud and can only load the public website. It cannot open SSH, FTP or the Plesk panel, so it has no way to use a server login. The upload has to be done in Plesk, over SSH, or by Claude running on a computer that has server access.
 
 ## What is in this folder
 
@@ -14,7 +14,9 @@ These are the 42 rewritten neighborhood pages as finished HTML, built in the liv
 
 ## How to put the pages on the server
 
-In Plesk:
+There are two ways. Use whichever you are more comfortable with.
+
+### In Plesk
 
 1. Open **Files** for chicagowindowsdoors.com and go to `httpdocs/neighborhoods`. You should see `loop.html`, `evanston.html` and the other pages there. If the folder looks different, stop there, because the zip is made for that layout.
 2. Make a backup on the server: select all the files, click **Add to Archive** and give the archive a name.
@@ -26,11 +28,35 @@ Then open one or two pages, for example https://chicagowindowsdoors.com/neighbor
 
 Plesk describes these File Manager steps in [Uploading Content with File Manager](https://docs.plesk.com/en-US/obsidian/administrator-guide/website-management/websites-and-domains/website-content/uploading-content-with-file-manager.74105/).
 
+### Over SSH
+
+If you have SSH access to the server, one command does the same job. The server downloads the tested zip straight from this repository, checks that it arrived intact, saves a backup of the current pages in your home folder, and replaces the 42 files.
+
+```bash
+cd /var/www/vhosts/chicagowindowsdoors.com/httpdocs/neighborhoods \
+  && tar czf ~/neighborhoods-backup-$(date +%F).tar.gz *.html \
+  && curl -fsSL -o /tmp/neighborhoods-upload.zip https://raw.githubusercontent.com/Mrverde1000/cwd/81ec493f3c9fd9513927059cd0eb1bf512a8ba4a/neighborhood-pages-final/neighborhoods-upload.zip \
+  && echo "7c4fc12387f052494b9d6e809ac824fee0328360861924e077af7997583ef428  /tmp/neighborhoods-upload.zip" | sha256sum -c - \
+  && unzip -o /tmp/neighborhoods-upload.zip \
+  && chown --reference=morgan-park.html *.html \
+  && rm /tmp/neighborhoods-upload.zip
+```
+
+The command stops at the first step that fails. If the very first step fails, the site's folder is somewhere else on your server and nothing has been changed. The download address and the checksum are pinned to the tested build, so they need updating if the pages are rebuilt.
+
+### After either way
+
 The file names and page addresses do not change, so nothing else on the site has to be updated for the new pages to work.
 
 ## How to undo it
 
-Upload `live-backup-2026-12-02.zip` to the same folder and extract it the same way, with **Replace existing files** ticked. That puts back all 43 pages exactly as they were.
+In Plesk, upload `live-backup-2026-12-02.zip` to the same folder and extract it the same way, with **Replace existing files** ticked. That puts back all 43 pages exactly as they were.
+
+Over SSH, go to the same folder and unpack the backup the command made, using the date in its file name:
+
+```bash
+cd /var/www/vhosts/chicagowindowsdoors.com/httpdocs/neighborhoods && tar xzf ~/neighborhoods-backup-2026-12-04.tar.gz
+```
 
 ## What changes on each page
 
